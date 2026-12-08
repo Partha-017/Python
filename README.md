@@ -26,7 +26,7 @@ A Python console quiz that asks multiple-choice questions one at a time, calcula
 Requires Python 3.8 or later. No external libraries are needed.
 
 ```
-python mcq_quiz_system.py
+python quiz.py
 ```
 
 To use your own questions, edit the `QUESTIONS` list at the top of the file (`answer` is the index 0-3 of the correct option). Marks can be changed with `MARKS_CORRECT` and `MARKS_WRONG`.
